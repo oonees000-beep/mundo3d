@@ -7,7 +7,7 @@ module.exports = async (req, res) => {
       method: 'POST',
       headers: { Authorization: 'Bearer ' + (process.env.MP_ACCESS_TOKEN || '').trim(), 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        items: [{ title: 'Curso de animaciones con IA', quantity: 1, unit_price: 29999, currency_id: 'ARS' }],
+        items: [{ title: 'Curso de animaciones con IA', quantity: 1, unit_price: 100, currency_id: 'ARS' }],
         back_urls: { success: site + '/', failure: site + '/', pending: site + '/' },
         auto_return: 'approved',
         external_reference: 'curso-animaciones'

@@ -11,5 +11,5 @@ module.exports = async (req, res) => {
     Date.parse(p.date_created) >= Date.parse('2026-12-23T06:00:00Z');
   if (!ok) { res.status(402).json({ error: 'pago no aprobado' }); return; }
   res.setHeader('Cache-Control', 'no-store');
-  res.json({ pdf: process.env.URL_PDF, zip: process.env.URL_ZIP });
+  res.json({ drive: process.env.URL_DRIVE });
 };
