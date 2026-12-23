@@ -1,0 +1,13 @@
+{
+  "name": "mundo3d",
+  "version": "1.0.0",
+  "description": "Curso de animaciones con IA",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build required for static HTML'",
+    "dev": "echo 'Development server not configured'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
