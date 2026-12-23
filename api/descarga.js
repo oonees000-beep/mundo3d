@@ -6,9 +6,7 @@ module.exports = async (req, res) => {
     headers: { Authorization: 'Bearer ' + (process.env.MP_ACCESS_TOKEN || '').trim() }
   });
   const p = await r.json();
-  // PRUEBA TEMPORAL $100 (link mpago.li/2FjSgVg). Para volver: revertir este commit.
-  const ok = p.status === 'approved' && p.currency_id === 'ARS' && p.transaction_amount === 100 &&
-    Date.parse(p.date_created) >= Date.parse('2026-12-23T06:00:00Z');
+  const ok = p.status === 'approved' && p.external_reference === 'curso-animaciones' && p.transaction_amount >= 29999;
   if (!ok) { res.status(402).json({ error: 'pago no aprobado' }); return; }
   res.setHeader('Cache-Control', 'no-store');
   res.json({ drive: process.env.URL_DRIVE });
