@@ -112,13 +112,15 @@ header nav a:hover{color:var(--ink)}
 .planes s{color:var(--mut)}.planes ul{list-style:none;padding:0;margin:0 0 10px;text-align:left;font-size:16px}.planes li{position:relative;padding:7px 0 7px 26px}.planes li::before{content:"✓";position:absolute;left:0;color:var(--goldtxt);font-weight:700}
 @media(max-width:760px){.caso{grid-template-columns:1fr;gap:24px}.reels,.grid3{grid-template-columns:1fr}}
 header nav a,header .btn{white-space:nowrap}.hero .btn{margin-bottom:10px}
+.accesos{display:none}header .wrap{max-width:900px}html{scroll-padding-top:96px}@media(max-width:760px){html{scroll-padding-top:128px}.accesos{display:flex;gap:4px;width:max-content;max-width:100%;margin:8px auto 0;overflow-x:auto;scrollbar-width:none}.accesos::-webkit-scrollbar{display:none}.accesos a{flex:none;background:var(--navy2);border:1px solid var(--navy3);border-radius:999px;padding:10px 9px;font-size:13px;line-height:1.2;font-weight:600;color:var(--ink);text-decoration:none;box-shadow:0 2px 8px rgba(20,26,51,.06)}}
 </style></head>
 <body>
 <header><div class="wrap">
 <a class="brand" href="#top">Animá con <span style="color:var(--gold)">IA</span></a>
-<nav><a href="#ejemplos">Ejemplos</a><a href="#reels">Videos a pedido</a><a href="#incluye">Qué incluye</a><a href="#preguntas">Preguntas</a></nav>
+<nav><a href="#ejemplos">Ejemplos</a><a href="#comprar">Precios</a><a href="#reels">Videos a pedido</a><a href="#incluye">Qué incluye</a><a href="#preguntas">Preguntas</a></nav>
 <a class="btn" href="#" data-buy>Comprar ahora</a>
-</div></header>
+</div><div class="accesos"><a href="#ejemplos">Ejemplos</a><a href="#comprar">Precios</a><a href="#reels">Reels</a><a href="#incluye">Qué trae</a><a href="#preguntas">Dudas</a></div>
+</header>
 <main id="top">
 <section class="hero"><div class="wrap">
 <div>
@@ -143,6 +145,10 @@ header nav a,header .btn{white-space:nowrap}.hero .btn{margin-bottom:10px}
 <p class="lead">Son videos hechos con el método del curso. Tocá uno para verlo con sonido.</p>
 </div>
 <div class="wrap"><div class="rail">
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir video de @planeta3dstudio"><video preload="none" playsinline poster="media/cuenta-1.jpg" src="media/cuenta-1.mp4"></video><span class="pl">▶</span></div></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir video de @planeta3dstudio"><video preload="none" playsinline poster="media/cuenta-2.jpg" src="media/cuenta-2.mp4"></video><span class="pl">▶</span></div></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir video de @planeta3dstudio"><video preload="none" playsinline poster="media/cuenta-3.jpg" src="media/cuenta-3.mp4"></video><span class="pl">▶</span></div></figure>
+<figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir video de @planeta3dstudio"><video preload="none" playsinline poster="media/cuenta-4.jpg" src="media/cuenta-4.mp4"></video><span class="pl">▶</span></div></figure>
 <figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Cómo se construyó Nordelta"><video preload="none" playsinline poster="media/nordelta.jpg" data-v="6"></video><span class="pl">▶</span></div><figcaption>Cómo se construyó Nordelta<span>Animación en 3D</span></figcaption></figure>
 <figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Cómo viven los cachalotes"><video preload="none" playsinline poster="media/cachalotes.jpg" data-v="0"></video><span class="pl">▶</span></div><figcaption>Cómo viven los cachalotes<span>Animación submarina</span></figcaption></figure>
 <figure class="vid"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir Cómo se construye una casa"><video preload="none" playsinline poster="media/construccion-casa.jpg" data-v="1"></video><span class="pl">▶</span></div><figcaption>Cómo se construye una casa<span>Paso a paso, en 3D</span></figcaption></figure>
@@ -204,8 +210,8 @@ header nav a,header .btn{white-space:nowrap}.hero .btn{margin-bottom:10px}
 <p class="lead">Pago único, en pesos. El curso es tuyo para siempre.</p>
 <div class="reels planes">
 <div class="card"><h3>Curso</h3><div><s>$35.000</s> <b>$29.999</b></div><ul><li>Documento del curso</li><li>Archivos para usar</li><li>Descarga inmediata</li></ul><div class="acts"><a class="btn" href="#" data-buy>Pagar $29.999</a></div></div>
-<div class="card"><h3>Curso + corrección</h3><div><b>$39.999</b></div><ul><li>Todo lo del curso</li><li>Me mandás tu primer video por WhatsApp y te digo qué mejorar</li></ul><div class="acts"><a class="btn" href="#" data-buy="correccion">Pagar $39.999</a></div></div>
-<div class="card top"><h3>Curso + 1 reel hecho</h3><div><b>$44.999</b></div><ul><li>Todo lo del curso</li><li>Te hago un reel, con voz, música y subtítulos</li><li>Ahorrás $5.000 frente a comprarlos por separado</li></ul><div class="acts"><a class="btn" href="#" data-buy="reel">Pagar $44.999</a></div></div>
+<div class="card"><h3>Curso + corrección</h3><div><b>$39.999</b></div><ul><li>Todo lo del curso</li><li>Me mandás tu primer video por WhatsApp y te digo qué mejorar</li></ul><div class="acts"><a class="btn" href="#" data-buy="correccion">Pagar $39.999</a><a class="btn ghost" href="#" data-wa-msg="Hola, tengo una consulta sobre el curso + corrección ($39.999)">Hablame por WhatsApp</a></div></div>
+<div class="card top"><h3>Curso + 1 reel hecho</h3><div><b>$44.999</b></div><ul><li>Todo lo del curso</li><li>Te hago un reel, con voz, música y subtítulos</li><li>Ahorrás $5.000 frente a comprarlos por separado</li></ul><div class="acts"><a class="btn" href="#" data-buy="reel">Pagar $44.999</a><a class="btn ghost" href="#" data-wa-msg="Hola, tengo una consulta sobre el curso + 1 reel ($44.999)">Hablame por WhatsApp</a></div></div>
 </div>
 <div class="pay"><span>Mercado Pago</span><span>Tarjeta de crédito</span><span>Tarjeta de débito</span></div>
 <p class="small" style="text-align:center">¿Dudas o problemas para pagar? <a href="#" data-wa>Escribime por WhatsApp</a>.</p>
