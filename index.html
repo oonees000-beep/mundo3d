@@ -131,7 +131,7 @@ header nav a,header .btn{white-space:nowrap}.hero .btn{margin-bottom:10px}
 <p class="small">Curso: pago único en pesos. Mercado Pago o tarjeta. Descarga al instante.</p>
 <p style="margin-top:20px"><a class="btn" href="#" data-buy>Comprar el curso</a> <a class="btn ghost" href="#reels">Pedir un video hecho</a></p><details class="rec"><summary>¿Ya pagaste y no se abrió la descarga? Recuperala acá</summary><div class="row"><input inputmode="numeric" autocomplete="off" placeholder="Número de operación de Mercado Pago" aria-label="Número de operación"><button class="btn" type="button" data-rec>Ir a mi descarga</button></div><span class="msg" hidden></span><span class="small">Lo encontrás en el comprobante de Mercado Pago o en el mail de confirmación.</span></details>
 </div>
-<div class="phone"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir el video de ejemplo"><video preload="none" playsinline loop poster="media/portada.jpg" data-v="3"></video><span class="pl">▶</span></div></div>
+<div class="phone"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir el video de ejemplo"><video preload="none" playsinline loop poster="media/portada-arbol.jpg" data-v="3"></video><span class="pl">▶</span></div></div>
 </div></section>
 
 <div class="stats"><div class="wrap">
@@ -246,7 +246,7 @@ header nav a,header .btn{white-space:nowrap}.hero .btn{margin-bottom:10px}
 <p class="small">Producto digital de descarga inmediata.</p>
 </div></footer>
 <script>
-var VID=["media/cachalotes.mp4","media/construccion-casa.mp4","media/mansion.mp4","media/portada.mp4","media/terreno.mp4","media/casa-de-campo.mp4","media/nordelta.mp4"];
+var VID=["media/cachalotes.mp4","media/construccion-casa.mp4","media/mansion.mp4","media/cuenta-4.mp4","media/terreno.mp4","media/casa-de-campo.mp4","media/nordelta.mp4"];
 var CONFIG={pay:"/api/pagar",drive:"",wa:"5493525441196"};
 function wa(t){window.open("https://wa.me/"+CONFIG.wa+"?text="+encodeURIComponent(t),"_blank")}
 document.querySelectorAll("[data-buy]").forEach(function(a){a.addEventListener("click",function(e){if(a.getAttribute("href")==="#comprar")return;e.preventDefault();if(CONFIG.pay){var pl=a.getAttribute("data-buy");location.href=CONFIG.pay+(pl?"?plan="+pl:"")}else{wa("Hola, quiero comprar el curso de animaciones con IA")}})});
