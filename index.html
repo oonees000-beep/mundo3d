@@ -114,6 +114,7 @@ header nav a:hover{color:var(--ink)}
 header nav a,header .btn{white-space:nowrap}.hero .btn{margin-bottom:10px}
 .accesos{display:none}header .wrap{max-width:900px}html{scroll-padding-top:96px}@media(max-width:760px){html{scroll-padding-top:128px}.accesos{display:flex;gap:4px;width:max-content;max-width:100%;margin:8px auto 0;overflow-x:auto;scrollbar-width:none}.accesos::-webkit-scrollbar{display:none}.accesos a{flex:none;background:var(--navy2);border:1px solid var(--navy3);border-radius:999px;padding:10px 9px;font-size:13px;line-height:1.2;font-weight:600;color:var(--ink);text-decoration:none;box-shadow:0 2px 8px rgba(20,26,51,.06)}}
 @media(max-width:380px){.accesos{gap:3px}.accesos a{padding:10px 7px;font-size:12.5px}}
+.transf{display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin:4px 0 14px;padding:11px 18px;border:2px dashed var(--goldtxt);border-radius:16px;text-decoration:none;color:var(--ink);font-size:16px;line-height:1.35}.transf b,.planes .transf b{display:block;font-size:16px;line-height:1.35;letter-spacing:0;color:var(--goldtxt)}.transf span{font-size:14px;color:var(--mut)}.planes .transf{width:100%;margin:8px 0 0;text-align:center}
 </style></head>
 <body>
 <header><div class="wrap">
@@ -129,7 +130,8 @@ header nav a,header .btn{white-space:nowrap}.hero .btn{margin-bottom:10px}
 <p class="sub">Casas, animales, historias, productos o lo que quieras contar. Aprendé a hacerlos con el curso, sin saber animar, o pedime el video terminado.</p>
 <div class="price"><s>$35.000</s><b>$29.999</b></div>
 <p class="small">Curso: pago único en pesos. Mercado Pago o tarjeta. Descarga al instante.</p>
-<p style="margin-top:20px"><a class="btn" href="#" data-buy>Comprar el curso</a> <a class="btn ghost" href="#reels">Pedir un video hecho</a></p><details class="rec"><summary>¿Ya pagaste y no se abrió la descarga? Recuperala acá</summary><div class="row"><input inputmode="numeric" autocomplete="off" placeholder="Número de operación de Mercado Pago" aria-label="Número de operación"><button class="btn" type="button" data-rec>Ir a mi descarga</button></div><span class="msg" hidden></span><span class="small">Lo encontrás en el comprobante de Mercado Pago o en el mail de confirmación.</span></details>
+<p style="margin-top:20px"><a class="btn" href="#" data-buy>Comprar el curso</a> <a class="btn ghost" href="#reels">Pedir un video hecho</a></p>
+<a class="transf" href="#" data-wa-msg="Hola, quiero comprar el curso por transferencia con el 10% de descuento ($26.999)"><b>10% menos por transferencia: $26.999</b><span>Tocá acá y escribime por WhatsApp</span></a><details class="rec"><summary>¿Ya pagaste y no se abrió la descarga? Recuperala acá</summary><div class="row"><input inputmode="numeric" autocomplete="off" placeholder="Número de operación de Mercado Pago" aria-label="Número de operación"><button class="btn" type="button" data-rec>Ir a mi descarga</button></div><span class="msg" hidden></span><span class="small">Lo encontrás en el comprobante de Mercado Pago o en el mail de confirmación.</span></details>
 </div>
 <div class="phone"><div class="vbox" role="button" tabindex="0" aria-label="Reproducir el video de ejemplo"><video preload="none" playsinline loop poster="media/portada-arbol.jpg" data-v="3"></video><span class="pl">▶</span></div></div>
 </div></section>
@@ -209,7 +211,7 @@ header nav a,header .btn{white-space:nowrap}.hero .btn{margin-bottom:10px}
 <h2>Elegí tu opción</h2>
 <p class="lead">Pago único, en pesos. El curso es tuyo para siempre.</p>
 <div class="reels planes">
-<div class="card"><h3>Curso</h3><div><s>$35.000</s> <b>$29.999</b></div><ul><li>Documento del curso</li><li>Archivos para usar</li><li>Descarga inmediata</li></ul><div class="acts"><a class="btn" href="#" data-buy>Pagar $29.999</a></div></div>
+<div class="card"><h3>Curso</h3><div><s>$35.000</s> <b>$29.999</b></div><ul><li>Documento del curso</li><li>Archivos para usar</li><li>Descarga inmediata</li></ul><div class="acts"><a class="btn" href="#" data-buy>Pagar $29.999</a><a class="transf" href="#" data-wa-msg="Hola, quiero comprar el curso por transferencia con el 10% de descuento ($26.999)"><b>10% menos por transferencia: $26.999</b><span>Tocá acá y escribime por WhatsApp</span></a></div></div>
 <div class="card"><h3>Curso + corrección</h3><div><b>$39.999</b></div><ul><li>Todo lo del curso</li><li>Me mandás tu primer video por WhatsApp y te digo qué mejorar</li></ul><div class="acts"><a class="btn" href="#" data-buy="correccion">Pagar $39.999</a><a class="btn ghost" href="#" data-wa-msg="Hola, tengo una consulta sobre el curso + corrección ($39.999)">Hablame por WhatsApp</a></div></div>
 <div class="card top"><h3>Curso + 1 reel hecho</h3><div><b>$44.999</b></div><ul><li>Todo lo del curso</li><li>Te hago un reel, con voz, música y subtítulos</li><li>Ahorrás $5.000 frente a comprarlos por separado</li></ul><div class="acts"><a class="btn" href="#" data-buy="reel">Pagar $44.999</a><a class="btn ghost" href="#" data-wa-msg="Hola, tengo una consulta sobre el curso + 1 reel ($44.999)">Hablame por WhatsApp</a></div></div>
 </div>
